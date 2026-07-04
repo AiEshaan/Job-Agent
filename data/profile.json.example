@@ -1,0 +1,38 @@
+{
+  "name": "Your Name",
+  "email": "you@example.com",
+  "phone": "+91-XXXXXXXXXX",
+  "location": "Bengaluru, India",
+  "linkedin": "https://linkedin.com/in/yourhandle",
+  "github": "https://github.com/yourhandle",
+  "target_roles": ["Software Engineer", "Backend Developer"],
+  "target_locations": ["Bengaluru", "Remote"],
+  "summary": "2 lines about who you are and what you're looking for.",
+  "skills": ["Python", "SQL", "React", "AWS"],
+  "experience": [
+    {
+      "company": "Company Name",
+      "title": "Job Title",
+      "start": "2023-01",
+      "end": "Present",
+      "bullets": [
+        "Achievement-focused bullet point with a number if possible.",
+        "Another bullet point."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Your University",
+      "degree": "B.Tech Computer Science",
+      "year": "2023"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Project Name",
+      "description": "One line description.",
+      "link": ""
+    }
+  ]
+}

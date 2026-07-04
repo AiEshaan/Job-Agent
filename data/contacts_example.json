@@ -1,0 +1,20 @@
+[
+  {
+    "name": "John Smith",
+    "company": "Google",
+    "domain": "google.com",
+    "title": "Engineering Manager"
+  },
+  {
+    "name": "Sarah Johnson",
+    "company": "Microsoft",
+    "domain": "microsoft.com",
+    "title": "Senior Software Engineer"
+  },
+  {
+    "name": "Mike Chen",
+    "company": "Amazon",
+    "domain": "amazon.com",
+    "title": "Tech Recruiter"
+  }
+]

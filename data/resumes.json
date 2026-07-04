@@ -1,0 +1,22 @@
+[
+  {
+    "role": "Software Engineer",
+    "file": "data/resumes/swe_resume.pdf",
+    "keywords": ["backend", "python", "java", "distributed systems", "api", "microservices", "software engineer", "sde"]
+  },
+  {
+    "role": "Web Developer",
+    "file": "data/resumes/webdev_resume.pdf",
+    "keywords": ["frontend", "react", "javascript", "css", "html", "web developer", "next.js", "ui development"]
+  },
+  {
+    "role": "Product Manager",
+    "file": "data/resumes/pm_resume.pdf",
+    "keywords": ["product manager", "roadmap", "stakeholder", "product strategy", "user research", "prd", "product requirements"]
+  },
+  {
+    "role": "UI/UX Designer",
+    "file": "data/resumes/uiux_resume.pdf",
+    "keywords": ["ui designer", "ux designer", "figma", "wireframe", "prototype", "user research", "design system"]
+  }
+]
